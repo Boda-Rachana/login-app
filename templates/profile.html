@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <div class="card">
+        <div class="avatar">{{ user.name[0] }}</div>
+        <h2>{{ user.name }}</h2>
+        <p class="subtitle">Welcome back, {{ username }}!</p>
+
+        <div class="profile-info">
+            <div class="info-row">
+                <span class="info-label">👤 Username</span>
+                <span class="info-value">{{ username }}</span>
+            </div>
+            <div class="info-row">
+                <span class="info-label">📧 Email</span>
+                <span class="info-value">{{ user.email }}</span>
+            </div>
+            <div class="info-row">
+                <span class="info-label">🔒 Status</span>
+                <span class="info-value" style="color: green;">● Logged In</span>
+            </div>
+        </div>
+
+        <a href="/logout" style="text-decoration:none;">
+            <button class="logout-btn" type="button">Logout</button>
+        </a>
+    </div>
+</div>
+
+</body>
+</html>
